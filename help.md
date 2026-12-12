@@ -13,6 +13,7 @@ To change a diagram later, select it in the editor and choose the edit (pencil) 
 - **Pan:** drag the diagram. On a phone, swipe sideways; vertical swipes scroll the page.
 - **Fit / 1:1:** fit the diagram to the space, or show it at actual size.
 - **Full screen:** the ⤢ button.
+- **Keyboard:** Tab to the diagram, then arrow keys pan (Shift for bigger steps), + and − zoom, 0 fits, 1 shows actual size.
 
 ## Fix an error
 If the Mermaid text has a mistake, the editor shows the line and column, the broken line with a marker, and what it expected there. Click the error to jump to the line. The preview keeps your last working diagram while you fix it.
