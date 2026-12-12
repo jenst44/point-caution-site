@@ -1,12 +1,12 @@
-# Privacy policy: Mermaid Diagrams for Confluence Cloud
+# Privacy policy: Mermaid Diagrams & Markdown for Confluence Cloud
 
 _Last updated: 12 December 2026. Publisher: Point Caution._
 
 **Short version: this app doesn't collect, store or send your data anywhere outside Atlassian.**
 
 ## What the app handles
-- **Diagram source and title.** When you save a diagram, its Mermaid text and title are stored in the Confluence page itself, as parameters of the macro, the same way Confluence stores any macro. They live in your Atlassian site, under your Atlassian data residency and retention settings.
-- **Rendering.** Diagrams are drawn by the Mermaid library inside the reader's browser. No diagram text is sent to any server for rendering.
+- **Diagram and Markdown text.** When you save a diagram or a Markdown block, its text (and a diagram's title and print image) are stored in the Confluence page itself, as parameters of the macro, the same way Confluence stores any macro. They live in your Atlassian site, under your Atlassian data residency and retention settings.
+- **Rendering.** Diagrams and Markdown are rendered inside the reader's browser. No content is sent to any server for rendering, and images linked from other websites are shown as links rather than loaded.
 - **License status.** Confluence tells the app whether your site's subscription is active, so the app can enable or disable editing. The app does not store it.
 
 ## What the app does not do
