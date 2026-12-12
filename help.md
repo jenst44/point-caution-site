@@ -12,7 +12,7 @@ To change a diagram later, select it in the editor and choose the edit (pencil) 
 - **Zoom:** the − and + buttons, or Ctrl/Cmd + scroll.
 - **Pan:** drag the diagram. On a phone, swipe sideways; vertical swipes scroll the page.
 - **Fit / 1:1:** fit the diagram to the space, or show it at actual size.
-- **Full screen:** the ⤢ button.
+- **Full screen:** the expand button (two diagonal arrows) at the right of the toolbar.
 - **Keyboard:** Tab to the diagram, then arrow keys pan (Shift for bigger steps), + and − zoom, 0 fits, 1 shows actual size.
 
 ## Fix an error
@@ -20,11 +20,14 @@ If the Mermaid text has a mistake, the editor shows the line and column, the bro
 
 Mermaid syntax reference: https://mermaid.js.org/intro/
 
+## Markdown macro
+Type `/markdown` in the editor to add a **Markdown** block: headings, lists, tables, code, links, and ```` ```mermaid ```` blocks that render as zoomable diagrams. Like diagrams, the text is searchable in Confluence and follows dark mode. Raw HTML isn't rendered (for safety), and images from other websites show as links so nothing is loaded from outside Atlassian. PDF and Word exports include the formatted text; Mermaid blocks inside Markdown export as code.
+
 ## Dark mode
 Diagrams follow Confluence's light or dark theme automatically.
 
 ## Export (PDF / Word)
-Exports currently include the diagram's Mermaid text and title. Rendered images in exports are coming in a later version.
+When you save a diagram, the app also saves a print-quality picture of it, and PDF and Word exports show that picture. Diagrams saved with an older version export as their Mermaid text until you open and save them again. Very large diagrams also export as text.
 
 ## Licensing
 Sites with up to 10 users can use the app free. If a paid subscription lapses, existing diagrams keep displaying and only editing is disabled.
