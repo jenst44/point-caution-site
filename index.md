@@ -33,3 +33,9 @@ Set a reminder on any issue for yourself, the assignee, watchers or anyone. Repe
 - [Privacy policy](jira-reminders/privacy)
 
 Support: pointcaution@proton.me (weekdays; replies within two business days)
+
+## Recurring Issues for Jira
+Repeat any Jira issue on a schedule: daily, weekly, monthly, quarterly or yearly, at the right local time.
+
+- [Help and documentation](jira-recurring/help)
+- [Privacy policy](jira-recurring/privacy)
