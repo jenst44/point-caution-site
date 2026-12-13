@@ -11,9 +11,13 @@
    - **Add the date to the summary**: "Check backups (2026-12-14)", so copies are easy to tell apart.
    - **Link each copy to this issue** (a "relates to" link).
    - **Skip a run while the last copy is still open**: no pile-up when last week's copy isn't done.
+   - **Ends**: never, after a number of copies, or on a date (the last run is on or before it).
 6. **Save schedule**.
 
 Copies are made within five minutes of each run time. You are the reporter of each copy where Jira allows it.
+
+## Make one now
+**Make one now** creates a copy straight away, without moving the schedule: handy to check what a copy looks like, or when something comes up early. It counts toward "after a number of copies".
 
 ## Times and time zones
 Schedules use the time zone of the person who makes them, shown under the form. A schedule stays at the same local time across daylight saving changes. "Last day" means the 28th, 29th, 30th or 31st, whichever ends the month.
@@ -21,7 +25,7 @@ Schedules use the time zone of the person who makes them, shown under the form. 
 If Jira or the app was unavailable for a while, the missed runs make one copy, not a burst.
 
 ## Recurring issues page
-**Apps → Recurring issues** lists every schedule you made across projects. **Pause** stops a schedule; **Resume** starts again from the next run (missed runs are not made up). **Remove** deletes the schedule; copies already made stay.
+**Apps → Recurring issues** lists every schedule you made across projects. **Pause** stops a schedule; **Resume** starts again from the next run (missed runs are not made up). **Remove** deletes the schedule; copies already made stay. Ended schedules stay listed until you remove them.
 
 Anyone who can see the template issue sees its schedules; only the person who made one can change it.
 
