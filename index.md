@@ -38,4 +38,22 @@ Repeat any Jira issue on a schedule: daily, weekly, monthly, quarterly or yearly
 - [Help and documentation](jira-recurring/help)
 - [Privacy policy](jira-recurring/privacy)
 
+## Markdown Import & Git Sync: Docs as Code for Confluence
+Keep Confluence pages in step with the Markdown in your Git repo: every update is a reviewed commit, edits are never overwritten
+
+- [Help and documentation](confluence-docs/help)
+- [Privacy policy](confluence-docs/privacy)
+
+## Audit Log Archive: Keep Jira Audit Records
+Keep every Jira audit record for years, search it in seconds and export CSV evidence for SOC 2 and ISO audits
+
+- [Help and documentation](jira-audit-archive/help)
+- [Privacy policy](jira-audit-archive/privacy)
+
+## Audit Log Archive: Keep Confluence Audit Records
+Keep every Confluence audit record past the 12-month limit, search it in seconds and export CSV evidence for SOC 2 and ISO
+
+- [Help and documentation](confluence-audit-archive/help)
+- [Privacy policy](confluence-audit-archive/privacy)
+
 Support: pointcaution@proton.me (weekdays; replies within two business days)
